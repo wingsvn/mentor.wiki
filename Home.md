@@ -1,0 +1,38 @@
+Welcome to the mentor wiki!
+
+# maandag 30.09.2024
+Vandaag heb ik mijn eerste mentoring sessie gehad. De les ging over hoe je met behulp van verschillende CSS technieken bepaalde layouts kunt creëren. De 1e jaars studenten kregen hierbij een deeltaak met 9 layouts die ze mochten nabouwen, met CSS grid, flexbox, float, position etc..
+
+Ik zat niet met mijn hele mentor team, ik ben aan gaan schuiven aan een tafel waar nog geen andere mentor bij zat. Hier heb ik de 1e jaarsstudenten geholpen met algemene dingen als "hoe maak je een issue aan" tot aan stap voor stap door één zo'n opdracht heen gaan. 
+
+
+In eerste instantie wisten ze niet zo goed hoe er precies een breakdown van de layouts gemaakt moesten worden.Een student had het volgende geschetst op basis van de bronnen die ze had gelezen, maar had eigenlijk niet zo'n goed idee waarom ze dit had gedaan.
+<img width="443" alt="image" src="https://github.com/user-attachments/assets/da9c6c12-5f26-402a-9ebe-a2a71ea00cb3">
+Ik heb toen geholpen met hoe je zo een layout beter kunt opdelen. Daarna had ik nog wat verteld over 'grid-template-areas' en uitgelegd hoe je met behulp van de breakdown de `grid-template-area` kunt invullen/koppelen.
+2 studenten aan mijn tafel hadden moeite met de indeling van het grid, als in hoe zorg je dat elke element de juiste breedte/grootte krijgt? Ik heb toen uitleg gegeven over `1fr` en uitgetekend hoe fracties werken.
+
+
+Ander voorbeeld:
+layout met 2 kolommen, waarvan de 2e kolom 2x zo breed was als de 1e kolom.
+student: 
+```css
+grid-template-areas: 
+"nav main main";
+grid-template-columns: 1fr 1fr 1fr;
+```
+
+Ik heb toen een tip gegeven dat het minprincipe klopt, maar dat het ook anders kan:
+namelijk met 2 kolommen ipv 3. Ze hadden daarna gelijk door hoe ze dat konden aanpassen.
+
+
+
+https://github.com/halima98/layout-in-css/issues/1
+https://github.com/halima98/layout-in-css/issues/2
+
+
+
+
+
+
+
+
